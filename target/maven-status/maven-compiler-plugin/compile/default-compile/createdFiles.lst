@@ -1,0 +1,9 @@
+ru/bekon/temperature/TemperatureConfig$EffectRule.class
+ru/bekon/temperature/TemperatureConfig.class
+ru/bekon/temperature/PlayerListener.class
+ru/bekon/temperature/TemperatureManager.class
+ru/bekon/temperature/TemperatureCommand.class
+ru/bekon/temperature/TemperatureConfig$StateDisplay.class
+ru/bekon/temperature/TemperatureConfig$HeatSource.class
+ru/bekon/temperature/TemperatureManager$TempState.class
+ru/bekon/temperature/TemperaturePlugin.class
