@@ -1,0 +1,24 @@
+name: TemperaturePlugin
+version: '1.0.0'
+main: ru.bekon.temperature.TemperaturePlugin
+api-version: '26.4.1'
+authors: [Bekon]
+description: Body temperature system. Players freeze away from heat, faster in water and iron armor, slower in leather armor.
+website: https://github.com/21rodion12-crypto/BekonPlugins
+
+commands:
+  temperature:
+    description: View and change player body temperature.
+    usage: /temperature help
+    aliases: [temp, freeze]
+
+permissions:
+  temperature.use:
+    description: View own body temperature.
+    default: true
+  temperature.admin:
+    description: Change temperature of other players, toggle bypass and reload config.
+    default: op
+  temperature.bypass:
+    description: Players with this permission ignore the temperature system (see settings.ignore-permission).
+    default: false
